@@ -1,4 +1,13 @@
-{
-    "active": true,
-    "message": "👋 Welcome to the new GCx Studio!"
-}
+    [
+      {
+        "title": "Welcome to GCx Core!",
+        "content": "We just launched our new website. Take a look around and explore the Animation Engine.",
+        "date": "June 15, 2026"
+      },
+      {
+        "title": "New Product Update",
+        "content": "Version 2.0 of our AI suite is out now. Click below to read the official release notes and see what's new.",
+        "link": "https://github.com/GCxCore",
+        "date": "June 10, 2026"
+      }
+    ]
